@@ -5,7 +5,7 @@ SECTIONS {
 	/* . 表示目前的位址 */
 	. = 0x80200000; /* 設定起始地址 */
 
-	// TODO: 弄懂這邊到底在幹嘛、註解筆記
+	/* TODO: 弄懂這邊到底在幹嘛、註解筆記 */
 
 	/* code of the program */
 	.text :{
@@ -24,6 +24,7 @@ SECTIONS {
 	}
 
 	/* This section contains read/write data with an initial value of zero. */
+	/* bbs 表示 block started by symbol */
 	.bss : ALIGN(4) {
 		__bss = .; /* 將當下的位址記錄到 __bss */
 		*(.bss .bss.* .sbss .sbss.*);
